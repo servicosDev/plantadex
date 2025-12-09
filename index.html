@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AmazonDex - Liquid Glass</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="logo">
+            <i class="fas fa-leaf"></i> AmazonDex
+        </div>
+        
+        <div class="search-bar-container">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" placeholder="Pesquisar planta...">
+        </div>
+
+        <button id="btn-open-form" class="btn-glass">
+            <i class="fas fa-plus"></i> Nova
+        </button>
+    </header>
+
+    <main id="app-container">
+        </main>
+
+    <div id="modal-form" class="modal-overlay hidden">
+        <div class="modal glass-modal">
+            <h2>Cadastrar Planta</h2>
+            <form id="plant-form">
+                <input type="text" id="plant-name" placeholder="Nome da Planta" required class="input-glass">
+                <input type="text" id="plant-type" placeholder="Tipo (ex: Medicinal)" required class="input-glass">
+                <textarea id="plant-desc" placeholder="Descrição..." required class="input-glass"></textarea>
+                
+                <label for="plant-photo" class="file-label glass-hover">
+                    <i class="fas fa-camera"></i> Escolher Foto
+                </label>
+                <input type="file" id="plant-photo" accept="image/*" required>
+                
+                <div class="modal-buttons">
+                    <button type="button" id="btn-cancel-form" class="btn-glass-secondary">Cancelar</button>
+                    <button type="submit" class="btn-glass-primary">Salvar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="modal-details" class="modal-overlay hidden">
+        <div class="modal glass-modal modal-view">
+            <button id="btn-close-details" class="close-icon">&times;</button>
+            <div class="detail-img-container">
+                <img id="detail-img" src="" alt="Detalhe">
+            </div>
+            <div class="detail-content">
+                <span id="detail-type" class="badge-glass">Tipo</span>
+                <h2 id="detail-name">Nome da Planta</h2>
+                <p id="detail-desc">Descrição...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
